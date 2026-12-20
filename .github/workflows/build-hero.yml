@@ -21,12 +21,7 @@ jobs:
         run: |
           if [ ! -f assets/avatar.png ]; then
             curl -fsSL -o /tmp/avatar.jpg "https://www.codebuff.com/api/v1/generate-image/02f87a76-6fae-4c62-9157-1c84a624550b.jpg"
-            python3 - <<'PY'
-            from PIL import Image
-            src = Image.open('/tmp/avatar.jpg').convert('RGB')
-            assert src.size == (1600, 1600), src.size
-            src.save('assets/avatar.png', 'PNG', optimize=True)
-            PY
+            python3 -c "from PIL import Image; src = Image.open('/tmp/avatar.jpg').convert('RGB'); assert src.size == (1600, 1600), src.size; src.save('assets/avatar.png', 'PNG', optimize=True)"
           fi
 
       - name: Generate hero PNGs
