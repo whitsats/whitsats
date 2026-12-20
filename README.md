@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whitsats/whitsats/main/assets/hero_dark.svg" />
-    <img alt="whitsats — 航玮 · 独立开发者 · AI 全栈 · 游戏与汉化" src="https://raw.githubusercontent.com/whitsats/whitsats/main/assets/hero_light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whitsats/whitsats/main/assets/hero_dark.png" />
+    <img alt="whitsats — 航玮 · 独立开发者 · AI 全栈 · 游戏与汉化" src="https://raw.githubusercontent.com/whitsats/whitsats/main/assets/hero_light.png" />
   </picture>
 </p>
 
