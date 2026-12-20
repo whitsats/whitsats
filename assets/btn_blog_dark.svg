@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="60" viewBox="0 0 284 60" font-family="Consolas, Menlo, 'DejaVu Sans Mono', 'Microsoft YaHei', 'PingFang SC', monospace" role="img" aria-label="Blog">
+<style>.px{shape-rendering:crispEdges;}</style>
+<g class="px">
+<path d="M6 0h272v3h3v51h-3v3H6v-3H3V3h3z" fill="#363C43"/>
+<path d="M9 3h266v3h3v45h-3v3H9v-3H6V6h3z" fill="#161B22"/>
+<rect x="9" y="54" width="266" height="3" fill="#F76E0A"/>
+</g>
+<g transform="translate(102.00,15.50)" fill="#F76E0A">
+<path d="M2 2h20v2h-20zM2 4h2v2h-2zM20 4h2v2h-2zM2 6h2v2h-2zM6 6h4v2h-4zM20 6h2v2h-2zM2 8h2v2h-2zM10 8h2v2h-2zM20 8h2v2h-2zM2 10h2v2h-2zM8 10h2v2h-2zM20 10h2v2h-2zM2 12h2v2h-2zM6 12h4v2h-4zM20 12h2v2h-2zM2 14h2v2h-2zM20 14h2v2h-2zM2 16h2v2h-2zM20 16h2v2h-2zM2 18h20v2h-20z"/>
+<rect x="12" y="14" width="4" height="2" fill="#F76E0A"><animate attributeName="opacity" values="1;0" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></rect>
+</g>
+<text x="138.00" y="35.5" font-size="18" fill="#C9D1D9">Blog</text>
+</svg>
