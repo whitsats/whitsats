@@ -1,0 +1,146 @@
+{
+  "whitsats": {
+    "oid": "b42e5735c37f562e906970549667970529c6fb89",
+    "commits": 21,
+    "additions": 1653,
+    "deletions": 906
+  },
+  "dsh-composer-pet": {
+    "oid": "5a0179f9ed3cb7872446bb63b2e69523a1878614",
+    "commits": 5,
+    "additions": 4079,
+    "deletions": 515
+  },
+  "kaggle-shim": {
+    "oid": "4d5b0dc19af05873243017d844b49627e073818c",
+    "commits": 3,
+    "additions": 1906,
+    "deletions": 756
+  },
+  "antigravity-mascot": {
+    "oid": "2e90c15163c94c0ce905aee6e0f172bac5502e27",
+    "commits": 1,
+    "additions": 7444,
+    "deletions": 0
+  },
+  "neon-rift": {
+    "oid": "d5b3547a60879390e45e71b6ce1c5e8506166838",
+    "commits": 19,
+    "additions": 37544,
+    "deletions": 2626
+  },
+  "doubao-interview-coach": {
+    "oid": "332fcb48d2cfb78c5a026dbe7909e2c093f7a89c",
+    "commits": 3,
+    "additions": 136,
+    "deletions": 0
+  },
+  "Project-models": {
+    "oid": "8d8ee1d49180c3f73c740eb3b45187001862f0b2",
+    "commits": 17,
+    "additions": 44798,
+    "deletions": 1121
+  },
+  "whitsats.github.io": {
+    "oid": "d513261feb6ee6861ee3045a69f587f7221cebe8",
+    "commits": 8,
+    "additions": 42897,
+    "deletions": 34683
+  },
+  "ai-dev-textbook": {
+    "oid": "257aac441b45424d899c7c1e54353e2383054e0d",
+    "commits": 82,
+    "additions": 267533,
+    "deletions": 3604
+  },
+  "chobits-gba-zh": {
+    "oid": "b79256eb821970c60ebd05b693df77403b9334d3",
+    "commits": 87,
+    "additions": 3201117,
+    "deletions": 276252
+  },
+  "chobits-gba-port": {
+    "oid": "4b520c31357bf2345964fde2453828296469c920",
+    "commits": 3,
+    "additions": 2888065,
+    "deletions": 11
+  },
+  "mihomo-party-overrides": {
+    "oid": "a1095eedb9ddafa6f3c3c5cea13d44c0ab16b399",
+    "commits": 3,
+    "additions": 494,
+    "deletions": 8
+  },
+  "chobits-ps2-port": {
+    "oid": "313def3936aa55aec665543a2da4cee3a9bcb956",
+    "commits": 4,
+    "additions": 31537,
+    "deletions": 4
+  },
+  "chobits-ps2-zh": {
+    "oid": "ff0d54cc1a8c16c106ae0b149d6acce039828f4b",
+    "commits": 4,
+    "additions": 66863,
+    "deletions": 7
+  },
+  "steam-xijiayi": {
+    "oid": "c00d7996b8cf8fcc8d58d2f6a95be20119867e02",
+    "commits": 4,
+    "additions": 6027,
+    "deletions": 2350
+  },
+  "is-pure-zh": {
+    "oid": "6678a9b2786b795ac11418873a86f15b5c1f441c",
+    "commits": 25,
+    "additions": 63227,
+    "deletions": 19027
+  },
+  "is-pure-port": {
+    "oid": "283d3278faa58c88dcfa72fcfd5f3abc0ea08260",
+    "commits": 13,
+    "additions": 45118,
+    "deletions": 479
+  },
+  "fadehost-placeholder": {
+    "oid": "62750c966575e53ffb0211d21d7882650dd3d975",
+    "commits": 4,
+    "additions": 53,
+    "deletions": 5
+  },
+  "changzheng-memorial": {
+    "oid": "88c4c21efb8fe0913fa110219f71713db11fc7a6",
+    "commits": 10,
+    "additions": 1157848,
+    "deletions": 789
+  },
+  "windows-shell": {
+    "oid": "c42c83b5911b62fbe2f261315f5bb49dc7111d95",
+    "commits": 1,
+    "additions": 155,
+    "deletions": 0
+  },
+  "sdd-course": {
+    "oid": "8505d9589d0445ecfbf8ead66036b5f1ab32aa4d",
+    "commits": 9,
+    "additions": 28445,
+    "deletions": 368
+  },
+  "langgraph-agent-course": {
+    "oid": "18d0ac7fd84948ea7094cacd6c89ff762e5f2be9",
+    "commits": 17,
+    "additions": 49412,
+    "deletions": 422
+  },
+  "eye-care-assistant": {
+    "oid": "e65643bdb8ca5eae20ade832dfd3571d59f1c02c",
+    "commits": 3,
+    "additions": 2419,
+    "deletions": 74
+  },
+  "to-tree-smart": {
+    "oid": "051822ff1707cd591fceb2e77ed6473655d2b788",
+    "commits": 9,
+    "additions": 2573,
+    "deletions": 1346
+  }
+}

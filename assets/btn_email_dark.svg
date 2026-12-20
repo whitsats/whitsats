@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="284" height="60" viewBox="0 0 284 60" font-family="Consolas, Menlo, 'DejaVu Sans Mono', 'Microsoft YaHei', 'PingFang SC', monospace" role="img" aria-label="Email">
+<svg xmlns="http://www.w3.org/2000/svg" width="332" height="62" viewBox="0 0 332 62" font-family="Consolas, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" role="img" aria-label="Email">
 <style>.px{shape-rendering:crispEdges;}</style>
 <g class="px">
-<path d="M6 0h272v3h3v51h-3v3H6v-3H3V3h3z" fill="#363C43"/>
-<path d="M9 3h266v3h3v45h-3v3H9v-3H6V6h3z" fill="#161B22"/>
-<rect x="9" y="54" width="266" height="3" fill="#A5D6FF"/>
+<path d="M6 0h320v3h3v53h-3v3H6v-3H3V3h3z" fill="#30363D"/>
+<path d="M9 3h314v3h3v47h-3v3H9v-3H6V6h3z" fill="#161B22"/>
+<rect x="9" y="56" width="314" height="3" fill="#A5D6FF"/>
 </g>
-<g transform="translate(96.50,15.50)" fill="#A5D6FF">
+<g transform="translate(120.50,16.50)" fill="#A5D6FF">
 <animateTransform attributeName="transform" type="translate" additive="sum" values="0,0;0,-3;0,0" keyTimes="0;0.85;0.95" dur="2.4s" calcMode="discrete" repeatCount="indefinite"/>
 <path d="M0 4h24v2h-24zM0 6h2v2h-2zM22 6h2v2h-2zM0 8h4v2h-4zM20 8h4v2h-4zM0 10h2v2h-2zM4 10h4v2h-4zM16 10h4v2h-4zM22 10h2v2h-2zM0 12h2v2h-2zM8 12h8v2h-8zM22 12h2v2h-2zM0 14h2v2h-2zM22 14h2v2h-2zM0 16h2v2h-2zM22 16h2v2h-2zM0 18h24v2h-24z"/>
 </g>
-<text x="132.50" y="35.5" font-size="18" fill="#C9D1D9">Email</text>
+<text x="156.50" y="36.5" font-size="18" font-weight="600" fill="#C9D1D9">Email</text>
 </svg>

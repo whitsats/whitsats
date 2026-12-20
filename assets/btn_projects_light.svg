@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="332" height="62" viewBox="0 0 332 62" font-family="Consolas, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" role="img" aria-label="Projects">
+<style>.px{shape-rendering:crispEdges;}</style>
+<g class="px">
+<path d="M6 0h320v3h3v53h-3v3H6v-3H3V3h3z" fill="#D0D7DE"/>
+<path d="M9 3h314v3h3v47h-3v3H9v-3H6V6h3z" fill="#FFFFFF"/>
+<rect x="9" y="56" width="314" height="3" fill="#C68A12"/>
+</g>
+<g transform="translate(104.00,16.50)" fill="#C68A12">
+<animateTransform attributeName="transform" type="translate" additive="sum" values="0,0;0,-3;0,0" keyTimes="0;0.85;0.95" dur="2.8s" calcMode="discrete" repeatCount="indefinite"/>
+<path d="M2 2h8v2h-8zM14 2h8v2h-8zM2 4h2v2h-2zM8 4h2v2h-2zM14 4h2v2h-2zM20 4h2v2h-2zM2 6h2v2h-2zM8 6h2v2h-2zM14 6h2v2h-2zM20 6h2v2h-2zM2 8h8v2h-8zM14 8h8v2h-8zM2 12h8v2h-8zM14 12h8v2h-8zM2 14h2v2h-2zM8 14h2v2h-2zM14 14h2v2h-2zM20 14h2v2h-2zM2 16h2v2h-2zM8 16h2v2h-2zM14 16h2v2h-2zM20 16h2v2h-2zM2 18h8v2h-8zM14 18h8v2h-8z"/>
+</g>
+<text x="140.00" y="36.5" font-size="18" font-weight="600" fill="#1F2328">Projects</text>
+</svg>

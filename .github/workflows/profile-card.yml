@@ -1,0 +1,56 @@
+name: Update Profile Card
+
+on:
+  schedule:
+    # 每天 UTC 00:30 自动更新 Uptime 与实时 GitHub Stats
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/**"
+      - "assets/bird_sticker.png"
+      - ".github/workflows/profile-card.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-card-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch GitHub stats
+        env:
+          GH_LOGIN: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/fetch_stats.py
+
+      - name: Regenerate profile SVGs
+        run: python .github/scripts/generate_pixel_assets.py
+
+      - name: Commit updated stats and SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache/ assets/hero_dark.svg assets/hero_light.svg assets/btn_*.svg
+          if git diff --cached --quiet; then
+            echo "No profile card changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh profile card stats and uptime"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
