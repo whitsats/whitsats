@@ -1,0 +1,45 @@
+name: Build Hero PNGs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow
+
+      - name: Download avatar if missing
+        run: |
+          if [ ! -f assets/avatar.png ]; then
+            curl -fsSL -o /tmp/avatar.jpg "https://www.codebuff.com/api/v1/generate-image/02f87a76-6fae-4c62-9157-1c84a624550b.jpg"
+            python3 - <<'PY'
+            from PIL import Image
+            src = Image.open('/tmp/avatar.jpg').convert('RGB')
+            assert src.size == (1600, 1600), src.size
+            src.save('assets/avatar.png', 'PNG', optimize=True)
+            PY
+          fi
+
+      - name: Generate hero PNGs
+        run: python3 .github/scripts/generate_hero_png.py
+
+      - name: Commit assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/avatar.png assets/hero_dark.png assets/hero_light.png
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Add cartoon avatar hero PNGs"
+            git push
+          fi
