@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="常用语言">
+<rect x="0.5" y="0.5" width="419" height="189" rx="10" fill="#0D1117" stroke="#30363D"/>
+<text x="24" y="34" fill="#00E5FF" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">常用语言</text>
+<text x="396" y="34" fill="#8B949E" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end">@whitsats</text>
+<line x1="24" y1="46" x2="396" y2="46" stroke="#30363D" stroke-width="1"/>
+<text x="24" y="72" fill="#C9D1D9" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12">Python</text>
+<text x="396" y="72" fill="#8B949E" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">51.9%</text>
+<rect x="24" y="78" width="372" height="6" rx="3" fill="#161B22"/>
+<rect x="24" y="78" width="193.2" height="6" rx="3" fill="#00E5FF"/>
+<text x="24" y="96" fill="#C9D1D9" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12">JavaScript</text>
+<text x="396" y="96" fill="#8B949E" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">23.8%</text>
+<rect x="24" y="102" width="372" height="6" rx="3" fill="#161B22"/>
+<rect x="24" y="102" width="88.5" height="6" rx="3" fill="#BD93F9"/>
+<text x="24" y="120" fill="#C9D1D9" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12">GDScript</text>
+<text x="396" y="120" fill="#8B949E" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">9.3%</text>
+<rect x="24" y="126" width="372" height="6" rx="3" fill="#161B22"/>
+<rect x="24" y="126" width="34.6" height="6" rx="3" fill="#00E5FF"/>
+<text x="24" y="144" fill="#C9D1D9" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12">HTML</text>
+<text x="396" y="144" fill="#8B949E" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">5.7%</text>
+<rect x="24" y="150" width="372" height="6" rx="3" fill="#161B22"/>
+<rect x="24" y="150" width="21.1" height="6" rx="3" fill="#BD93F9"/>
+<text x="24" y="168" fill="#C9D1D9" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12">TypeScript</text>
+<text x="396" y="168" fill="#8B949E" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">2.5%</text>
+<rect x="24" y="174" width="372" height="6" rx="3" fill="#161B22"/>
+<rect x="24" y="174" width="9.4" height="6" rx="3" fill="#00E5FF"/>
+</svg>
