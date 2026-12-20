@@ -64,12 +64,8 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=whitsats&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=BD93F9&text_color=C9D1D9&ring_color=00E5FF&locale=cn" alt="GitHub Stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whitsats&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&locale=cn" alt="Top Languages" />
-
-<br/>
-
-<img width="60%" src="https://streak-stats.demolab.com?user=whitsats&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=00E5FF&fire=BD93F9&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&locale=zh_Hans" alt="GitHub Streak" />
+<img width="48%" src="https://raw.githubusercontent.com/whitsats/whitsats/main/assets/stats.svg" alt="GitHub 统计" />
+<img width="48%" src="https://raw.githubusercontent.com/whitsats/whitsats/main/assets/top-langs.svg" alt="常用语言" />
 
 </div>
 
