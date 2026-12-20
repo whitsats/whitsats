@@ -2,7 +2,7 @@
 
 # whitsats / 航玮
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1200&color=00E5FF&center=true&vCenter=true&width=700&height=45&lines=%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85%20%C2%B7%20AI%20%E5%85%A8%E6%A0%88%E6%95%99%E5%AD%A6%20%C2%B7%20%E6%B8%B8%E6%88%8F%E4%B8%8E%E6%B1%89%E5%8C%96%3B%E5%86%99%E8%AE%B2%E4%B9%89%20%C2%B7%20%E5%81%9A%E6%B1%89%E5%8C%96%20%C2%B7%20%E9%80%A0%E5%B0%8F%E6%B8%B8%E6%88%8F" alt="独立开发者 · AI 全栈教学 · 游戏与汉化" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1200&color=00E5FF&center=true&vCenter=true&width=700&height=45&lines=%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85%20%C2%B7%20AI%20%E5%85%A8%E6%A0%88%20%C2%B7%20%E6%B8%B8%E6%88%8F%E4%B8%8E%E6%B1%89%E5%8C%96%3B%E5%86%99%E4%BB%A3%E7%A0%81%20%C2%B7%20%E5%81%9A%E6%B1%89%E5%8C%96%20%C2%B7%20%E9%80%A0%E5%B0%8F%E6%B8%B8%E6%88%8F" alt="独立开发者 · AI 全栈 · 游戏与汉化" />
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 独立开发者，也是长期写博客的博主。平时主要做三件事：
 
-- **AI 全栈教学**：把智能体开发、规格驱动开发（SDD）、Java 与 AI 全栈项目写成能直接上手的讲义、教材和可运行 Demo。
+- **AI 全栈工程**：智能体开发、规格驱动开发（SDD）、Java + AI 全栈项目，附开源教材与可运行 Demo。
 - **游戏与汉化**：做 PS2 / GBA 老游戏的中文汉化与移植，也写浏览器里点开就能玩的网页小游戏。
 - **持续记录**：把踩过的坑和做过的项目整理成文章，发布在 [W'Blog](https://whitsats.github.io/)。
 
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-![AI 全栈教学](https://img.shields.io/badge/AI%20%E5%85%A8%E6%A0%88%E6%95%99%E5%AD%A6-00E5FF?style=flat-square&labelColor=0D1117)
+![AI 全栈](https://img.shields.io/badge/AI%20%E5%85%A8%E6%A0%88-00E5FF?style=flat-square&labelColor=0D1117)
 ![游戏汉化与移植](https://img.shields.io/badge/%E6%B8%B8%E6%88%8F%E6%B1%89%E5%8C%96%E4%B8%8E%E7%A7%BB%E6%A4%8D-BD93F9?style=flat-square&labelColor=0D1117)
 ![独立开发](https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91-00E5FF?style=flat-square&labelColor=0D1117)
 ![技术写作](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E5%86%99%E4%BD%9C-BD93F9?style=flat-square&labelColor=0D1117)
