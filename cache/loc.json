@@ -1,9 +1,9 @@
 {
   "whitsats": {
-    "oid": "52c6d0605ec4f43a48e5fd62b1ae73263e779028",
-    "commits": 36,
-    "additions": 2981,
-    "deletions": 1806
+    "oid": "f712d91690e1821a0ba9bec81058602671369670",
+    "commits": 37,
+    "additions": 3004,
+    "deletions": 1829
   },
   "dsh-composer-pet": {
     "oid": "ca77aa2abd8617f27e9e7ead9f30429415601d5a",
@@ -24,10 +24,10 @@
     "deletions": 0
   },
   "neon-rift": {
-    "oid": "e872f3f9dd7862655553486de76b36ffb3db57e0",
-    "commits": 20,
-    "additions": 37632,
-    "deletions": 2626
+    "oid": "d1787918d11eabeb7184f83733c6db374a56aa38",
+    "commits": 21,
+    "additions": 37785,
+    "deletions": 2632
   },
   "doubao-interview-coach": {
     "oid": "31e18606def3c125379bc088c52a0e4a8c90b3b3",
@@ -42,10 +42,10 @@
     "deletions": 1139
   },
   "whitsats.github.io": {
-    "oid": "e66864450a9b8308522d8cbc6c36548f42b19607",
-    "commits": 12,
-    "additions": 43012,
-    "deletions": 34685
+    "oid": "dd3e3ef13906e02a7a419cd7cc055e7f4b0dae16",
+    "commits": 15,
+    "additions": 44186,
+    "deletions": 35708
   },
   "ai-dev-textbook": {
     "oid": "e599c0845f6365c786b96f5b47e782bbd9939616",
@@ -54,10 +54,10 @@
     "deletions": 3625
   },
   "chobits-gba-zh": {
-    "oid": "d43a3d18ffe5b1ead796ac95b3db6136c8826333",
-    "commits": 88,
-    "additions": 3201205,
-    "deletions": 276252
+    "oid": "218412e0d4dfd9cc19e055513eec8b89fe7cce68",
+    "commits": 89,
+    "additions": 3201514,
+    "deletions": 276337
   },
   "chobits-gba-port": {
     "oid": "9820de515a692ab34b445c85e5fb463c71ec8b7b",
@@ -72,16 +72,16 @@
     "deletions": 27
   },
   "chobits-ps2-port": {
-    "oid": "4a8608f686e8d68ab97a7a5ce6771f90f424f394",
-    "commits": 5,
-    "additions": 31625,
-    "deletions": 4
+    "oid": "413d95442d5e537412bc0f94c31dc768953e21a1",
+    "commits": 6,
+    "additions": 31970,
+    "deletions": 87
   },
   "chobits-ps2-zh": {
-    "oid": "33e8c31e1ddd8f6e03b9a27617b3e5b676bfe4bf",
-    "commits": 5,
-    "additions": 66951,
-    "deletions": 7
+    "oid": "8261f93f8266b16e0eb035d03077d9e5ee7cc61f",
+    "commits": 6,
+    "additions": 67278,
+    "deletions": 78
   },
   "steam-xijiayi": {
     "oid": "ca212c977894d2b4db7a52f7e449697201037d54",
@@ -108,10 +108,10 @@
     "deletions": 5
   },
   "changzheng-memorial": {
-    "oid": "88c4c21efb8fe0913fa110219f71713db11fc7a6",
-    "commits": 10,
-    "additions": 1157848,
-    "deletions": 789
+    "oid": "1c1c2dc3e0b0969cbc58bf731c6c50e846ee3192",
+    "commits": 11,
+    "additions": 1157927,
+    "deletions": 791
   },
   "windows-shell": {
     "oid": "8261ea035f538b4119921464d5858fb543f401ba",
@@ -144,15 +144,15 @@
     "deletions": 1353
   },
   "margin": {
-    "oid": "aab6d2c35a6c0e157056a167782633dd567fda02",
-    "commits": 15,
-    "additions": 42740,
+    "oid": "ea5da88e0c3c5721e54c4aed57d2945426fbaf28",
+    "commits": 16,
+    "additions": 42786,
     "deletions": 4087
   },
   "skill-draft-brawl": {
-    "oid": "17087937dd0dfd80d4d0559d3329aff8a13f12d6",
-    "commits": 1,
-    "additions": 12212,
-    "deletions": 0
+    "oid": "277d5519f251141f502a4703508362a2b6148e72",
+    "commits": 4,
+    "additions": 33623,
+    "deletions": 712
   }
 }
